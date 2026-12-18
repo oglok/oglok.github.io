@@ -157,3 +157,7 @@ gems:
 
 # Beautiful Jekyll / Dean Attali
 # 2fc73a3a967e97599c9763d05e564189
+
+# Serve /.well-known/ (Jekyll skips dot folders by default), e.g. Tesla Fleet public key
+include:
+  - .well-known
